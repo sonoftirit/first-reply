@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f4f1;
+  --ink: #15171c;
+  --muted: #6b6f78;
+  --line: #e6e3dd;
+  --accent: #f0531c;
+  --accent-ink: #b2350b;
+  --accent-soft: #fff1ea;
+}
+
+@theme inline {
+  --font-sans: ui-sans-serif, -apple-system, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+}
