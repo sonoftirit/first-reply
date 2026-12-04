@@ -1,6 +1,6 @@
 # FirstReply: a speed-to-lead inbox for car dealers
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** https://first-reply-two.vercel.app
 
 A demo inbox for a (fictional) dealership, Lakeshore Motors in Kelowna. Leads come in from the website, text, Facebook and missed calls. Each one gets a first reply drafted in seconds, and **Autopilot** can send it on its own.
 
